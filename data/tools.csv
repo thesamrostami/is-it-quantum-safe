@@ -1,0 +1,61 @@
+name,category,host
+Microsoft 365 (sign-in),Email and office,login.microsoftonline.com
+Outlook on the web,Email and office,outlook.office.com
+Google Workspace (sign-in),Email and office,accounts.google.com
+Zoho Workplace,Email and office,accounts.zoho.eu
+Slack,Chat and calls,app.slack.com
+Microsoft Teams,Chat and calls,teams.microsoft.com
+Zoom,Chat and calls,zoom.us
+WhatsApp Web,Chat and calls,web.whatsapp.com
+Xero,Accounting and payroll,login.xero.com
+QuickBooks,Accounting and payroll,accounts.intuit.com
+Sage Accounting,Accounting and payroll,app.sbc.sage.com
+FreeAgent,Accounting and payroll,login.freeagent.com
+Dext,Accounting and payroll,app.dext.com
+HMRC online services,Government,www.tax.service.gov.uk
+Companies House,Government,identity.company-information.service.gov.uk
+Barclays,Banking and payments,bank.barclays.co.uk
+HSBC UK,Banking and payments,www.hsbc.co.uk
+Lloyds Bank,Banking and payments,securebusiness.lloydsbank.co.uk
+NatWest,Banking and payments,www.onlinebanking.natwest.com
+Starling Bank,Banking and payments,app.starlingbank.com
+Monzo,Banking and payments,business.monzo.com
+Tide,Banking and payments,web.tide.co
+Wise,Banking and payments,wise.com
+Stripe,Banking and payments,dashboard.stripe.com
+PayPal,Banking and payments,www.paypal.com
+GoCardless,Banking and payments,manage.gocardless.com
+Pleo,Banking and payments,app.pleo.io
+Shopify,Selling online,accounts.shopify.com
+Amazon Seller Central UK,Selling online,sellercentral.amazon.co.uk
+eBay UK,Selling online,signin.ebay.co.uk
+Etsy,Selling online,www.etsy.com
+Squarespace,Selling online,login.squarespace.com
+Wix,Selling online,users.wix.com
+WordPress.com,Selling online,wordpress.com
+HubSpot,Sales and marketing,app.hubspot.com
+Salesforce,Sales and marketing,login.salesforce.com
+Pipedrive,Sales and marketing,app.pipedrive.com
+Mailchimp,Sales and marketing,login.mailchimp.com
+Canva,Sales and marketing,www.canva.com
+Zendesk (help centre),Sales and marketing,support.zendesk.com
+Dropbox,Files and projects,www.dropbox.com
+Box,Files and projects,account.box.com
+Notion,Files and projects,app.notion.com
+Atlassian (Jira and Trello),Files and projects,id.atlassian.com
+Asana,Files and projects,app.asana.com
+monday.com,Files and projects,auth.monday.com
+DocuSign,Files and projects,account.docusign.com
+Deel,HR,app.deel.com
+BrightHR,HR,app.brighthr.com
+Breathe HR,HR,login.breathehr.com
+1Password,Security and IT,my.1password.com
+LastPass,Security and IT,lastpass.com
+GitHub,Security and IT,github.com
+AWS console,Cloud and hosting,signin.aws.amazon.com
+Azure portal,Cloud and hosting,portal.azure.com
+Cloudflare dashboard,Cloud and hosting,dash.cloudflare.com
+GoDaddy,Cloud and hosting,sso.godaddy.com
+IONOS,Cloud and hosting,login.ionos.co.uk
+123 Reg,Cloud and hosting,sso.123-reg.co.uk
+Fasthosts,Cloud and hosting,login.admin.fasthosts.co.uk
