@@ -26,14 +26,15 @@ For most small businesses, much of the work will come through updates from suppl
 | Step | Who | By when |
 |---|---|---|
 | List the tools and systems we rely on | **[name]** | **[date]** |
-| Ask each supplier about their plan | **[name]** | **[date]** |
-| Check our website and email for post-quantum support | **[name]** | **[date]** |
+| Check our website for post-quantum support | **[name]** | **[date]** |
+| Keep browsers and devices updated | **[name]** | Ongoing |
+| Add the post-quantum questions to our buying and renewal checklist | **[name]** | **[date]** |
 | Mark data we must keep private for 7+ years | **[name]** | **[date]** |
-| Review again | **[name]** | Every 6 months |
+| Review the [table](https://github.com/thesamrostami/is-it-quantum-safe#the-table) for the tools we use | **[name]** | Every few months |
 
 ## What we need
 
-**[Budget, time or decisions needed. Often: "nothing extra yet, just time to do the list and send the emails."]**
+**[Budget, time or decisions needed. Often: "nothing extra yet, just a little time to check our website and update our buying checklist."]**
 
 ---
 

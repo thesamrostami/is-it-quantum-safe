@@ -148,7 +148,7 @@ Some tools (like Salesforce and Zendesk) also run on a separate domain for each 
 
 - **✅ Yes:** the host we tested accepts post-quantum key exchange. If your browser is up to date, your connection to it is protected against harvest now, decrypt later.
 - **🟡 Partly:** some of the servers behind that host accept it and some don't. This often means they're part way through switching it on.
-- **❌ Not yet:** the host we tested doesn't accept post-quantum key exchange yet. The connection is still secure today. It just doesn't have the new protection.
+- **❌ Not yet:** the host we tested doesn't accept post-quantum key exchange yet. The connection is still secure today. It just doesn't have the new protection. For a big provider, this usually means wait, not act. They'll switch it on through updates, and you'll see it change here.
 - **⚠️ Couldn't test:** the test didn't get an answer this time. It'll try again next week.
 
 ### What it doesn't tell you
@@ -161,7 +161,7 @@ It doesn't check:
 - other parts of the service, like its mobile app, API, email servers or other websites
 - other post-quantum options apart from `X25519MLKEM768` (see [How the test works](#how-the-test-works))
 
-A ❌ isn't a reason to stop using a tool. It's a reason to ask them about their plan.
+A ❌ isn't a reason to stop using a tool. If you're choosing or renewing one, it's a good thing to ask about (see [Questions for suppliers](templates/questions-for-suppliers.md)).
 
 ---
 
@@ -169,13 +169,15 @@ A ❌ isn't a reason to stop using a tool. It's a reason to ask them about their
 
 ### If you run a small business on off-the-shelf tools
 
-Most of this will happen for you through updates. Your job is to keep track.
+Most of this will happen for you through updates. Focus on the few things you control.
 
-- [ ] List the tools and services you rely on
-- [ ] Check them in the table above
-- [ ] For anything ❌ or missing, send the [email to your suppliers](templates/email-to-suppliers.md)
+- [ ] List the tools and services you rely on, and check them in the table above
+- [ ] If a tool you use is ❌, there's nothing to do. It'll come through updates, and this table re-checks every Monday.
 - [ ] Check your own website (see [Check your own site](#check-your-own-site))
-- [ ] Keep software, browsers and devices updated
+- [ ] If your website host is ❌ in the table, check your site. The table tests the host's login page, not the sites it hosts. If your site says no, a hosting update or putting it behind Cloudflare usually fixes it.
+- [ ] Keep your browser updated. Chrome, Edge and Firefox already support post-quantum encryption.
+- [ ] Keep other software and devices updated too
+- [ ] When you buy or renew a tool, use the [questions for suppliers](templates/questions-for-suppliers.md). That's when you have leverage.
 - [ ] Note any data you must keep private for 7+ years (customer records, contracts, health data). That's what harvest now, decrypt later goes after.
 
 ### If you build your own software
@@ -193,7 +195,7 @@ Your clients will ask you. Some probably already have.
 
 - [ ] Run your clients' main sites through the [scanner](#check-your-own-site)
 - [ ] Start a simple list per client of systems that use encryption (VPNs, firewalls, email, remote access, line-of-business apps)
-- [ ] Ask your hardware and software vendors for their roadmaps
+- [ ] Ask your hardware and software vendors for their roadmaps. You have real vendor relationships here (firewalls, VPNs, line-of-business software), so asking is worth it. The [questions for suppliers](templates/questions-for-suppliers.md) are a good start.
 - [ ] Share the [one-pager](templates/one-pager.md) with clients who want the short version
 
 ---
@@ -237,7 +239,7 @@ If your site says no, it's often a hosting or software update away. Ask your hos
 
 ## Templates
 
-- [Email to your suppliers](templates/email-to-suppliers.md): five questions to ask about their post-quantum plan
+- [Questions for suppliers](templates/questions-for-suppliers.md): 5 questions to ask when you're choosing or renewing a tool or supplier. Works as an email too.
 - [One-pager for your boss or clients](templates/one-pager.md): what this is and what we're doing, in one page
 
 ---
