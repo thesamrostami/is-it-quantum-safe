@@ -1,0 +1,61 @@
+date,name,host,status
+2026-12-04,Microsoft 365 (sign-in),login.microsoftonline.com,no
+2026-12-04,Outlook on the web,outlook.office.com,no
+2026-12-04,Google Workspace (sign-in),accounts.google.com,yes
+2026-12-04,Zoho Workplace,accounts.zoho.eu,yes
+2026-12-04,Slack,app.slack.com,no
+2026-12-04,Microsoft Teams,teams.microsoft.com,no
+2026-12-04,Zoom,zoom.us,yes
+2026-12-04,WhatsApp Web,web.whatsapp.com,yes
+2026-12-04,Xero,login.xero.com,yes
+2026-12-04,QuickBooks,accounts.intuit.com,yes
+2026-12-04,Sage Accounting,app.sbc.sage.com,yes
+2026-12-04,FreeAgent,login.freeagent.com,no
+2026-12-04,Dext,app.dext.com,no
+2026-12-04,HMRC online services,www.tax.service.gov.uk,yes
+2026-12-04,Companies House,identity.company-information.service.gov.uk,no
+2026-12-04,Barclays,bank.barclays.co.uk,yes
+2026-12-04,HSBC UK,www.hsbc.co.uk,yes
+2026-12-04,Lloyds Bank,securebusiness.lloydsbank.co.uk,yes
+2026-12-04,NatWest,www.onlinebanking.natwest.com,yes
+2026-12-04,Starling Bank,app.starlingbank.com,yes
+2026-12-04,Monzo,business.monzo.com,yes
+2026-12-04,Tide,web.tide.co,yes
+2026-12-04,Wise,wise.com,yes
+2026-12-04,Stripe,dashboard.stripe.com,no
+2026-12-04,PayPal,www.paypal.com,yes
+2026-12-04,GoCardless,manage.gocardless.com,yes
+2026-12-04,Pleo,app.pleo.io,yes
+2026-12-04,Shopify,accounts.shopify.com,yes
+2026-12-04,Amazon Seller Central UK,sellercentral.amazon.co.uk,yes
+2026-12-04,eBay UK,signin.ebay.co.uk,yes
+2026-12-04,Etsy,www.etsy.com,yes
+2026-12-04,Squarespace,login.squarespace.com,yes
+2026-12-04,Wix,users.wix.com,yes
+2026-12-04,WordPress.com,wordpress.com,yes
+2026-12-04,HubSpot,app.hubspot.com,yes
+2026-12-04,Salesforce,login.salesforce.com,no
+2026-12-04,Pipedrive,app.pipedrive.com,yes
+2026-12-04,Mailchimp,login.mailchimp.com,yes
+2026-12-04,Canva,www.canva.com,yes
+2026-12-04,Zendesk (help centre),support.zendesk.com,yes
+2026-12-04,Dropbox,www.dropbox.com,yes
+2026-12-04,Box,account.box.com,yes
+2026-12-04,Notion,app.notion.com,yes
+2026-12-04,Atlassian (Jira and Trello),id.atlassian.com,yes
+2026-12-04,Asana,app.asana.com,yes
+2026-12-04,monday.com,auth.monday.com,yes
+2026-12-04,DocuSign,account.docusign.com,no
+2026-12-04,Deel,app.deel.com,yes
+2026-12-04,BrightHR,app.brighthr.com,yes
+2026-12-04,Breathe HR,login.breathehr.com,yes
+2026-12-04,1Password,my.1password.com,yes
+2026-12-04,LastPass,lastpass.com,yes
+2026-12-04,GitHub,github.com,no
+2026-12-04,AWS console,signin.aws.amazon.com,yes
+2026-12-04,Azure portal,portal.azure.com,yes
+2026-12-04,Cloudflare dashboard,dash.cloudflare.com,yes
+2026-12-04,GoDaddy,sso.godaddy.com,no
+2026-12-04,IONOS,login.ionos.co.uk,no
+2026-12-04,123 Reg,sso.123-reg.co.uk,yes
+2026-12-04,Fasthosts,login.admin.fasthosts.co.uk,no

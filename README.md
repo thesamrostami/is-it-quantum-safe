@@ -23,7 +23,123 @@ For most small businesses, the switch will come through updates from the tools y
 ## The table
 
 <!-- TABLE:START -->
-*The first scan runs automatically when this repo is set up. Results will appear here.*
+**46 of 60 tools tested support post-quantum encryption today.** Last checked: 2026-12-04.
+
+#### Email and office
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Google Workspace (sign-in) | ✅ Yes | `accounts.google.com` | TLS 1.3 |
+| Microsoft 365 (sign-in) | ❌ Not yet | `login.microsoftonline.com` | TLS 1.3 |
+| Outlook on the web | ❌ Not yet | `outlook.office.com` | TLS 1.3 |
+| Zoho Workplace | ✅ Yes | `accounts.zoho.eu` | TLS 1.3 |
+
+#### Chat and calls
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Microsoft Teams | ❌ Not yet | `teams.microsoft.com` | TLS 1.3 |
+| Slack | ❌ Not yet | `app.slack.com` | TLS 1.3 |
+| WhatsApp Web | ✅ Yes | `web.whatsapp.com` | TLS 1.3 |
+| Zoom | ✅ Yes | `zoom.us` | TLS 1.3 |
+
+#### Accounting and payroll
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Dext | ❌ Not yet | `app.dext.com` | TLS 1.2 |
+| FreeAgent | ❌ Not yet | `login.freeagent.com` | TLS 1.3 |
+| QuickBooks | ✅ Yes | `accounts.intuit.com` | TLS 1.3 |
+| Sage Accounting | ✅ Yes | `app.sbc.sage.com` | TLS 1.3 |
+| Xero | ✅ Yes | `login.xero.com` | TLS 1.3 |
+
+#### Government
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Companies House | ❌ Not yet | `identity.company-information.service.gov.uk` | TLS 1.2 |
+| HMRC online services | ✅ Yes | `www.tax.service.gov.uk` | TLS 1.3 |
+
+#### Banking and payments
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Barclays | ✅ Yes | `bank.barclays.co.uk` | TLS 1.3 |
+| GoCardless | ✅ Yes | `manage.gocardless.com` | TLS 1.3 |
+| HSBC UK | ✅ Yes | `www.hsbc.co.uk` | TLS 1.3 |
+| Lloyds Bank | ✅ Yes | `securebusiness.lloydsbank.co.uk` | TLS 1.3 |
+| Monzo | ✅ Yes | `business.monzo.com` | TLS 1.3 |
+| NatWest | ✅ Yes | `www.onlinebanking.natwest.com` | TLS 1.3 |
+| PayPal | ✅ Yes | `www.paypal.com` | TLS 1.3 |
+| Pleo | ✅ Yes | `app.pleo.io` | TLS 1.3 |
+| Starling Bank | ✅ Yes | `app.starlingbank.com` | TLS 1.3 |
+| Stripe | ❌ Not yet | `dashboard.stripe.com` | TLS 1.3 |
+| Tide | ✅ Yes | `web.tide.co` | TLS 1.3 |
+| Wise | ✅ Yes | `wise.com` | TLS 1.3 |
+
+#### Selling online
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Amazon Seller Central UK | ✅ Yes | `sellercentral.amazon.co.uk` | TLS 1.3 |
+| Etsy | ✅ Yes | `www.etsy.com` | TLS 1.3 |
+| Shopify | ✅ Yes | `accounts.shopify.com` | TLS 1.3 |
+| Squarespace | ✅ Yes | `login.squarespace.com` | TLS 1.3 |
+| Wix | ✅ Yes | `users.wix.com` | TLS 1.3 |
+| WordPress.com | ✅ Yes | `wordpress.com` | TLS 1.3 |
+| eBay UK | ✅ Yes | `signin.ebay.co.uk` | TLS 1.3 |
+
+#### Sales and marketing
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Canva | ✅ Yes | `www.canva.com` | TLS 1.3 |
+| HubSpot | ✅ Yes | `app.hubspot.com` | TLS 1.3 |
+| Mailchimp | ✅ Yes | `login.mailchimp.com` | TLS 1.3 |
+| Pipedrive | ✅ Yes | `app.pipedrive.com` | TLS 1.3 |
+| Salesforce | ❌ Not yet | `login.salesforce.com` | TLS 1.3 |
+| Zendesk (help centre) | ✅ Yes | `support.zendesk.com` | TLS 1.3 |
+
+#### Files and projects
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Asana | ✅ Yes | `app.asana.com` | TLS 1.3 |
+| Atlassian (Jira and Trello) | ✅ Yes | `id.atlassian.com` | TLS 1.3 |
+| Box | ✅ Yes | `account.box.com` | TLS 1.3 |
+| DocuSign | ❌ Not yet | `account.docusign.com` | TLS 1.3 |
+| Dropbox | ✅ Yes | `www.dropbox.com` | TLS 1.3 |
+| Notion | ✅ Yes | `app.notion.com` | TLS 1.3 |
+| monday.com | ✅ Yes | `auth.monday.com` | TLS 1.3 |
+
+#### HR
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| Breathe HR | ✅ Yes | `login.breathehr.com` | TLS 1.3 |
+| BrightHR | ✅ Yes | `app.brighthr.com` | TLS 1.3 |
+| Deel | ✅ Yes | `app.deel.com` | TLS 1.3 |
+
+#### Security and IT
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| 1Password | ✅ Yes | `my.1password.com` | TLS 1.3 |
+| GitHub | ❌ Not yet | `github.com` | TLS 1.3 |
+| LastPass | ✅ Yes | `lastpass.com` | TLS 1.3 |
+
+#### Cloud and hosting
+
+| Tool | Post-quantum encryption | Host we tested | TLS |
+|---|---|---|---|
+| 123 Reg | ✅ Yes | `sso.123-reg.co.uk` | TLS 1.3 |
+| AWS console | ✅ Yes | `signin.aws.amazon.com` | TLS 1.3 |
+| Azure portal | ✅ Yes | `portal.azure.com` | TLS 1.3 |
+| Cloudflare dashboard | ✅ Yes | `dash.cloudflare.com` | TLS 1.3 |
+| Fasthosts | ❌ Not yet | `login.admin.fasthosts.co.uk` | TLS 1.2 |
+| GoDaddy | ❌ Not yet | `sso.godaddy.com` | TLS 1.2 |
+| IONOS | ❌ Not yet | `login.ionos.co.uk` | TLS 1.2 |
+
 <!-- TABLE:END -->
 
 Some tools (like Salesforce and Zendesk) also run on a separate domain for each customer. We don't test those.

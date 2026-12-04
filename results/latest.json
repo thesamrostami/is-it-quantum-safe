@@ -1,0 +1,486 @@
+{
+  "checked_at": "2026-12-04",
+  "method": "Five TLS 1.3 handshakes offering only X25519MLKEM768 (hybrid ML-KEM). yes: all that got an answer worked. partial: some worked, some were refused. no: all were refused.",
+  "results": [
+    {
+      "name": "Microsoft 365 (sign-in)",
+      "category": "Email and office",
+      "host": "login.microsoftonline.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Outlook on the web",
+      "category": "Email and office",
+      "host": "outlook.office.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Google Workspace (sign-in)",
+      "category": "Email and office",
+      "host": "accounts.google.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Zoho Workplace",
+      "category": "Email and office",
+      "host": "accounts.zoho.eu",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Slack",
+      "category": "Chat and calls",
+      "host": "app.slack.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Microsoft Teams",
+      "category": "Chat and calls",
+      "host": "teams.microsoft.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Zoom",
+      "category": "Chat and calls",
+      "host": "zoom.us",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "WhatsApp Web",
+      "category": "Chat and calls",
+      "host": "web.whatsapp.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Xero",
+      "category": "Accounting and payroll",
+      "host": "login.xero.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "QuickBooks",
+      "category": "Accounting and payroll",
+      "host": "accounts.intuit.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Sage Accounting",
+      "category": "Accounting and payroll",
+      "host": "app.sbc.sage.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "FreeAgent",
+      "category": "Accounting and payroll",
+      "host": "login.freeagent.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Dext",
+      "category": "Accounting and payroll",
+      "host": "app.dext.com",
+      "status": "no",
+      "tls_version": "TLS 1.2",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "HMRC online services",
+      "category": "Government",
+      "host": "www.tax.service.gov.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Companies House",
+      "category": "Government",
+      "host": "identity.company-information.service.gov.uk",
+      "status": "no",
+      "tls_version": "TLS 1.2",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Barclays",
+      "category": "Banking and payments",
+      "host": "bank.barclays.co.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "HSBC UK",
+      "category": "Banking and payments",
+      "host": "www.hsbc.co.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Lloyds Bank",
+      "category": "Banking and payments",
+      "host": "securebusiness.lloydsbank.co.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "NatWest",
+      "category": "Banking and payments",
+      "host": "www.onlinebanking.natwest.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Starling Bank",
+      "category": "Banking and payments",
+      "host": "app.starlingbank.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Monzo",
+      "category": "Banking and payments",
+      "host": "business.monzo.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Tide",
+      "category": "Banking and payments",
+      "host": "web.tide.co",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Wise",
+      "category": "Banking and payments",
+      "host": "wise.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Stripe",
+      "category": "Banking and payments",
+      "host": "dashboard.stripe.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "PayPal",
+      "category": "Banking and payments",
+      "host": "www.paypal.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "GoCardless",
+      "category": "Banking and payments",
+      "host": "manage.gocardless.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Pleo",
+      "category": "Banking and payments",
+      "host": "app.pleo.io",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Shopify",
+      "category": "Selling online",
+      "host": "accounts.shopify.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Amazon Seller Central UK",
+      "category": "Selling online",
+      "host": "sellercentral.amazon.co.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "eBay UK",
+      "category": "Selling online",
+      "host": "signin.ebay.co.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Etsy",
+      "category": "Selling online",
+      "host": "www.etsy.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Squarespace",
+      "category": "Selling online",
+      "host": "login.squarespace.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Wix",
+      "category": "Selling online",
+      "host": "users.wix.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "WordPress.com",
+      "category": "Selling online",
+      "host": "wordpress.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "HubSpot",
+      "category": "Sales and marketing",
+      "host": "app.hubspot.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Salesforce",
+      "category": "Sales and marketing",
+      "host": "login.salesforce.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Pipedrive",
+      "category": "Sales and marketing",
+      "host": "app.pipedrive.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Mailchimp",
+      "category": "Sales and marketing",
+      "host": "login.mailchimp.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Canva",
+      "category": "Sales and marketing",
+      "host": "www.canva.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Zendesk (help centre)",
+      "category": "Sales and marketing",
+      "host": "support.zendesk.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Dropbox",
+      "category": "Files and projects",
+      "host": "www.dropbox.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Box",
+      "category": "Files and projects",
+      "host": "account.box.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Notion",
+      "category": "Files and projects",
+      "host": "app.notion.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Atlassian (Jira and Trello)",
+      "category": "Files and projects",
+      "host": "id.atlassian.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Asana",
+      "category": "Files and projects",
+      "host": "app.asana.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "monday.com",
+      "category": "Files and projects",
+      "host": "auth.monday.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "DocuSign",
+      "category": "Files and projects",
+      "host": "account.docusign.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Deel",
+      "category": "HR",
+      "host": "app.deel.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "BrightHR",
+      "category": "HR",
+      "host": "app.brighthr.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "Breathe HR",
+      "category": "HR",
+      "host": "login.breathehr.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "1Password",
+      "category": "Security and IT",
+      "host": "my.1password.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "LastPass",
+      "category": "Security and IT",
+      "host": "lastpass.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "GitHub",
+      "category": "Security and IT",
+      "host": "github.com",
+      "status": "no",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "AWS console",
+      "category": "Cloud and hosting",
+      "host": "signin.aws.amazon.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Azure portal",
+      "category": "Cloud and hosting",
+      "host": "portal.azure.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Cloudflare dashboard",
+      "category": "Cloud and hosting",
+      "host": "dash.cloudflare.com",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "ECDSA P-256"
+    },
+    {
+      "name": "GoDaddy",
+      "category": "Cloud and hosting",
+      "host": "sso.godaddy.com",
+      "status": "no",
+      "tls_version": "TLS 1.2",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "IONOS",
+      "category": "Cloud and hosting",
+      "host": "login.ionos.co.uk",
+      "status": "no",
+      "tls_version": "TLS 1.2",
+      "cert_key": "RSA-4096"
+    },
+    {
+      "name": "123 Reg",
+      "category": "Cloud and hosting",
+      "host": "sso.123-reg.co.uk",
+      "status": "yes",
+      "tls_version": "TLS 1.3",
+      "cert_key": "RSA-2048"
+    },
+    {
+      "name": "Fasthosts",
+      "category": "Cloud and hosting",
+      "host": "login.admin.fasthosts.co.uk",
+      "status": "no",
+      "tls_version": "TLS 1.2",
+      "cert_key": "RSA-4096"
+    }
+  ]
+}
