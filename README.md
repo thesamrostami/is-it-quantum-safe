@@ -23,7 +23,7 @@ For most small businesses, the switch will come through updates from the tools y
 ## The table
 
 <!-- TABLE:START -->
-**46 of 60 tools tested support post-quantum encryption today.** Last checked: 2026-12-04.
+**47 of 60 tools tested support post-quantum encryption today.** Last checked: 2026-12-07.
 
 #### Email and office
 
@@ -47,7 +47,7 @@ For most small businesses, the switch will come through updates from the tools y
 
 | Tool | Post-quantum encryption | Host we tested | TLS |
 |---|---|---|---|
-| Dext | ❌ Not yet | `app.dext.com` | TLS 1.2 |
+| Dext | ✅ Yes | `app.dext.com` | TLS 1.3 |
 | FreeAgent | ❌ Not yet | `login.freeagent.com` | TLS 1.3 |
 | QuickBooks | ✅ Yes | `accounts.intuit.com` | TLS 1.3 |
 | Sage Accounting | ✅ Yes | `app.sbc.sage.com` | TLS 1.3 |
